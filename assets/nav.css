@@ -1,0 +1,49 @@
+/* Navigatie */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #63d866;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Responsive: op klein scherm 3 naast elkaar */
+@media (max-width: 700px) {
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0;
+        margin-top: 20px;
+    }
+    nav li {
+        margin: 0;
+        text-align: center;
+    }
+    nav a {
+        font-size: 1.1rem;
+        padding: 10px 0;
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}
